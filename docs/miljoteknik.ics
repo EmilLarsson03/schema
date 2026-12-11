@@ -7,59 +7,11 @@ X-PUBLISHED-TTL:PT20M
 CALSCALE:GREGORIAN
 PRODID:-//TimeEdit\\\, //TimeEdit//EN
 BEGIN:VEVENT
-DTSTART:20261210T121500Z
-DTEND:20261210T150000Z
-UID:3981384--425816690-0@timeedit.com
-DTSTAMP:20261210T091055Z
-LAST-MODIFIED:20261210T091055Z
-URL:https://use.mazemap.com/?campusid=742&sharepoitype=identifier&sharepoi=
- E0007003%3A2R.18
-SUMMARY:Miljöteknik: SE
-LOCATION:Lokal: R18
-DESCRIPTION:Kurs: Miljöteknik \nLärare: Annica Carlsson \nInformation: Av
- slutande LC-projektseminarium: resultat och reflektioner \nInformation: Se
-  tid för din grupp på samarbetsytan \nUndervisningstyp: Seminarium \nKar
- ta: https://use.mazemap.com/?campusid=742&sharepoitype=identifier&sharepoi
- =E0007003%3A2R.18\nID 3981384
-END:VEVENT
-BEGIN:VEVENT
-DTSTART:20261210T121500Z
-DTEND:20261210T150000Z
-UID:3981385--425816690-0@timeedit.com
-DTSTAMP:20261210T091055Z
-LAST-MODIFIED:20261210T091055Z
-URL:https://use.mazemap.com/?campusid=742&sharepoitype=identifier&sharepoi=
- E0007003%3A2R.19
-SUMMARY:Miljöteknik: SE
-LOCATION:Lokal: R19
-DESCRIPTION:Kurs: Miljöteknik \nLärare: Hanna Zanatta \nInformation: Avsl
- utande LC-projektseminarium: resultat och reflektioner \nInformation: Se t
- id för din grupp på samarbetsytan \nUndervisningstyp: Seminarium \nKarta
- : https://use.mazemap.com/?campusid=742&sharepoitype=identifier&sharepoi=E
- 0007003%3A2R.19\nID 3981385
-END:VEVENT
-BEGIN:VEVENT
-DTSTART:20261210T121500Z
-DTEND:20261210T150000Z
-UID:3981386--425816690-0@timeedit.com
-DTSTAMP:20261210T091055Z
-LAST-MODIFIED:20261210T091055Z
-URL:https://use.mazemap.com/?campusid=742&sharepoitype=identifier&sharepoi=
- E0007003%3A2R.22
-SUMMARY:Miljöteknik: SE
-LOCATION:Lokal: R22
-DESCRIPTION:Kurs: Miljöteknik \nLärare: Petter Alsén \nInformation: Avsl
- utande LC-projektseminarium: resultat och reflektioner. \nInformation: Se 
- tid för din grupp på samarbetsytan \nUndervisningstyp: Seminarium \nKart
- a: https://use.mazemap.com/?campusid=742&sharepoitype=identifier&sharepoi=
- E0007003%3A2R.22\nID 3981386
-END:VEVENT
-BEGIN:VEVENT
 DTSTART:20261211T091500Z
 DTEND:20261211T110000Z
 UID:3937663--425816690-0@timeedit.com
-DTSTAMP:20261210T091055Z
-LAST-MODIFIED:20261210T091055Z
+DTSTAMP:20261211T051040Z
+LAST-MODIFIED:20261211T051040Z
 URL:https://use.mazemap.com/?campusid=742&sharepoitype=identifier&sharepoi=
  E0007001%3A317%3A213
 SUMMARY:Miljöteknik: Eget Arbete
@@ -73,24 +25,23 @@ BEGIN:VEVENT
 DTSTART:20261215T071500Z
 DTEND:20261215T090000Z
 UID:3981387--425816690-0@timeedit.com
-DTSTAMP:20261210T091055Z
-LAST-MODIFIED:20261210T091055Z
+DTSTAMP:20261211T051040Z
+LAST-MODIFIED:20261211T051040Z
 URL:https://use.mazemap.com/?campusid=742&sharepoitype=identifier&sharepoi=
  E0007003%3A2P.30
-SUMMARY:Miljöteknik: SE
+SUMMARY:Miljöteknik: Eget Arbete
 LOCATION:Lokal: P30
-DESCRIPTION:Kurs: Miljöteknik \nLärare: Annica Carlsson \nInformation: Ex
- tra: Avslutande LC-projektseminarium: resultat och reflektioner \nInformat
- ion: Kompletteringstillfälle vid eventuellt missat seminarium \nUndervisn
- ingstyp: Seminarium \nKarta: https://use.mazemap.com/?campusid=742&sharepo
- itype=identifier&sharepoi=E0007003%3A2P.30\nID 3981387
+DESCRIPTION:Kurs: Miljöteknik \nLärare: Annica Carlsson \nInformation: Ti
+ d för eget arbete med kursmoment efter eget behov. \nUndervisningstyp: Eg
+ et arbete \nKarta: https://use.mazemap.com/?campusid=742&sharepoitype=iden
+ tifier&sharepoi=E0007003%3A2P.30\nID 3981387
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261216T091500Z
 DTEND:20261216T110000Z
 UID:3937664--425816690-0@timeedit.com
-DTSTAMP:20261210T091055Z
-LAST-MODIFIED:20261210T091055Z
+DTSTAMP:20261211T051040Z
+LAST-MODIFIED:20261211T051040Z
 URL:https://use.mazemap.com/?campusid=742&sharepoitype=identifier&sharepoi=
  E0007001%3A2C%3A872
 SUMMARY:Miljöteknik: Föreläsning
@@ -104,8 +55,8 @@ BEGIN:VEVENT
 DTSTART:20261217T120000Z
 DTEND:20261217T160000Z
 UID:3981388--425816690-0@timeedit.com
-DTSTAMP:20261210T091055Z
-LAST-MODIFIED:20261210T091055Z
+DTSTAMP:20261211T051040Z
+LAST-MODIFIED:20261211T051040Z
 SUMMARY:Miljöteknik: Eget Arbete
 LOCATION:Lokal: Ingen lokal
 DESCRIPTION:Kurs: Miljöteknik \nInformation: Tid för eget arbete med kurs
@@ -115,8 +66,8 @@ BEGIN:VEVENT
 DTSTART:20261218T091500Z
 DTEND:20261218T110000Z
 UID:3937665--425816690-0@timeedit.com
-DTSTAMP:20261210T091055Z
-LAST-MODIFIED:20261210T091055Z
+DTSTAMP:20261211T051040Z
+LAST-MODIFIED:20261211T051040Z
 SUMMARY:Miljöteknik: Eget Arbete
 LOCATION:
 DESCRIPTION:Kurs: Miljöteknik \nInformation: Tid för eget arbete med kurs
