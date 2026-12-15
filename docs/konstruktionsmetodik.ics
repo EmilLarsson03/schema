@@ -7,30 +7,18 @@ X-PUBLISHED-TTL:PT20M
 CALSCALE:GREGORIAN
 PRODID:-//TimeEdit\\\, //TimeEdit//EN
 BEGIN:VEVENT
-DTSTART:20261214T071500Z
-DTEND:20261214T090000Z
-UID:4016116--425816690-0@timeedit.com
-DTSTAMP:20261214T091903Z
-LAST-MODIFIED:20261214T091903Z
-URL:https://use.mazemap.com/?campusid=742&sharepoitype=identifier&sharepoi=
- E0007005%3AA%3A244
-SUMMARY:Konstruktionsmetodik: SE
-LOCATION:Lokal: TemCas
-DESCRIPTION:Kurs: Konstruktionsmetodik \nLärare: Fredric Malm \nInformatio
- n: Presentation \nUndervisningstyp: Seminarium \nKarta: https://use.mazema
- p.com/?campusid=742&sharepoitype=identifier&sharepoi=E0007005%3AA%3A244\nI
- D 4016116
-END:VEVENT
-BEGIN:VEVENT
 DTSTART:20261216T141500Z
 DTEND:20261216T160000Z
 UID:4016119--425816690-0@timeedit.com
-DTSTAMP:20261214T091903Z
-LAST-MODIFIED:20261214T091903Z
+DTSTAMP:20261215T092302Z
+LAST-MODIFIED:20261215T092302Z
+URL:https://use.mazemap.com/?campusid=742&sharepoitype=identifier&sharepoi=
+ E0007001%3A3C%3A883
 SUMMARY:Konstruktionsmetodik: SE
-LOCATION:Lokal: Ingen lokal
+LOCATION:Lokal: A37
 DESCRIPTION:Kurs: Konstruktionsmetodik \nLärare: Fredric Malm \nInformatio
  n: Demonstration \nRum: DESI2  \nMer information finns på Lisam \nUndervi
- sningstyp: Seminarium\nID 4016119
+ sningstyp: Seminarium \nKarta: https://use.mazemap.com/?campusid=742&share
+ poitype=identifier&sharepoi=E0007001%3A3C%3A883\nID 4016119
 END:VEVENT
 END:VCALENDAR
