@@ -6,19 +6,4 @@ X-WR-CALDESC:Date limit 2026-11-30 - 2031-12-21
 X-PUBLISHED-TTL:PT20M
 CALSCALE:GREGORIAN
 PRODID:-//TimeEdit\\\, //TimeEdit//EN
-BEGIN:VEVENT
-DTSTART:20261216T141500Z
-DTEND:20261216T160000Z
-UID:4016119--425816690-0@timeedit.com
-DTSTAMP:20261216T234319Z
-LAST-MODIFIED:20261216T234319Z
-URL:https://use.mazemap.com/?campusid=742&sharepoitype=identifier&sharepoi=
- E0007001%3A3C%3A883
-SUMMARY:Konstruktionsmetodik: SE
-LOCATION:Lokal: A37
-DESCRIPTION:Kurs: Konstruktionsmetodik \nLärare: Fredric Malm \nInformatio
- n: Demonstration \nRum: DESI2  \nMer information finns på Lisam \nUndervi
- sningstyp: Seminarium \nKarta: https://use.mazemap.com/?campusid=742&share
- poitype=identifier&sharepoi=E0007001%3A3C%3A883\nID 4016119
-END:VEVENT
 END:VCALENDAR

@@ -7,25 +7,11 @@ X-PUBLISHED-TTL:PT20M
 CALSCALE:GREGORIAN
 PRODID:-//TimeEdit\\\, //TimeEdit//EN
 BEGIN:VEVENT
-DTSTART:20261216T071500Z
-DTEND:20261216T090000Z
-UID:3968435--425816690-0@timeedit.com
-DTSTAMP:20261216T234319Z
-LAST-MODIFIED:20261216T234319Z
-URL:https://use.mazemap.com/?campusid=742&sharepoitype=identifier&sharepoi=
- E0007003%3A2P.42
-SUMMARY:Mekanik - Dynamik: Lektion
-LOCATION:Lokal: P42
-DESCRIPTION:Kurs: Mekanik - dynamik \nLärare: Hampus Hederberg \nUndervisn
- ingstyp: Lektion \nKarta: https://use.mazemap.com/?campusid=742&sharepoity
- pe=identifier&sharepoi=E0007003%3A2P.42\nID 3968435
-END:VEVENT
-BEGIN:VEVENT
 DTSTART:20261217T121500Z
 DTEND:20261217T140000Z
 UID:4203919--425816690-0@timeedit.com
-DTSTAMP:20261216T234319Z
-LAST-MODIFIED:20261216T234319Z
+DTSTAMP:20261217T042547Z
+LAST-MODIFIED:20261217T042547Z
 URL:https://use.mazemap.com/?campusid=742&sharepoitype=identifier&sharepoi=
  E0007018%3AE324
 SUMMARY:Mekanik - Dynamik: Lektion
