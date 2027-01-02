@@ -1,0 +1,112 @@
+BEGIN:VCALENDAR
+X-WR-CALNAME:Sannolikhetslära och statistik
+VERSION:2.0
+METHOD:PUBLISH
+X-WR-CALDESC:Date limit 2026-12-14 - 2032-01-04
+X-PUBLISHED-TTL:PT20M
+CALSCALE:GREGORIAN
+PRODID:-//TimeEdit\\\, //TimeEdit//EN
+BEGIN:VEVENT
+DTSTART:20270118T121500Z
+DTEND:20270118T140000Z
+UID:4102242--425816690-0@timeedit.com
+DTSTAMP:20270102T133914Z
+LAST-MODIFIED:20270102T133914Z
+URL:https://use.mazemap.com/?campusid=742&sharepoitype=identifier&sharepoi=
+ E0007003%3A2C.2
+SUMMARY:Sannolikhetslära och statistik: Föreläsning
+LOCATION:Lokal: C2
+DESCRIPTION:Kurs: Sannolikhetslära och statistik\, grundkurs \nLärare: Xi
+ angfeng Yang \nInformation: Lecture 1 (for DI2\, DPU2\, and KB3ci) \nUnder
+ visningstyp: Föreläsning \nKarta: https://use.mazemap.com/?campusid=742&
+ sharepoitype=identifier&sharepoi=E0007003%3A2C.2\nID 4102242
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20270120T071500Z
+DTEND:20270120T090000Z
+UID:4102244--425816690-0@timeedit.com
+DTSTAMP:20270102T133914Z
+LAST-MODIFIED:20270102T133914Z
+URL:https://use.mazemap.com/?campusid=742&sharepoitype=identifier&sharepoi=
+ E0007003%3A2C.1
+SUMMARY:Sannolikhetslära och statistik: Föreläsning
+LOCATION:Lokal: C1
+DESCRIPTION:Kurs: Sannolikhetslära och statistik\, grundkurs \nLärare: Xi
+ angfeng Yang \nInformation: Lecture 2 \nUndervisningstyp: Föreläsning \n
+ Karta: https://use.mazemap.com/?campusid=742&sharepoitype=identifier&share
+ poi=E0007003%3A2C.1\nID 4102244
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20270122T121500Z
+DTEND:20270122T140000Z
+UID:4102245--425816690-0@timeedit.com
+DTSTAMP:20270102T133914Z
+LAST-MODIFIED:20270102T133914Z
+URL:https://use.mazemap.com/?campusid=742&sharepoitype=identifier&sharepoi=
+ E0007003%3A2C.1
+SUMMARY:Sannolikhetslära och statistik: Föreläsning
+LOCATION:Lokal: C1
+DESCRIPTION:Kurs: Sannolikhetslära och statistik\, grundkurs \nLärare: Xi
+ angfeng Yang \nInformation: Lecture 3 \nUndervisningstyp: Föreläsning \n
+ Karta: https://use.mazemap.com/?campusid=742&sharepoitype=identifier&share
+ poi=E0007003%3A2C.1\nID 4102245
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20270125T121500Z
+DTEND:20270125T140000Z
+UID:4102246--425816690-0@timeedit.com
+DTSTAMP:20270102T133914Z
+LAST-MODIFIED:20270102T133914Z
+URL:https://use.mazemap.com/?campusid=742&sharepoitype=identifier&sharepoi=
+ E0007003%3A2C.1
+SUMMARY:Sannolikhetslära och statistik: Föreläsning
+LOCATION:Lokal: C1
+DESCRIPTION:Kurs: Sannolikhetslära och statistik\, grundkurs \nLärare: Xi
+ angfeng Yang \nInformation: Lecture 4 \nUndervisningstyp: Föreläsning \n
+ Karta: https://use.mazemap.com/?campusid=742&sharepoitype=identifier&share
+ poi=E0007003%3A2C.1\nID 4102246
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20270125T141500Z
+DTEND:20270125T160000Z
+UID:4144690--425816690-0@timeedit.com
+DTSTAMP:20270102T133914Z
+LAST-MODIFIED:20270102T133914Z
+URL:https://use.mazemap.com/?campusid=742&sharepoitype=identifier&sharepoi=
+ E0007003%3A2U3
+SUMMARY:Sannolikhetslära och statistik: Lektion
+LOCATION:Lokal: U3
+DESCRIPTION:Kurs: Sannolikhetslära och statistik\, grundkurs \nLärare: Ci
+ gdem Cengiz \nUndervisningstyp: Lektion \nKarta: https://use.mazemap.com/?
+ campusid=742&sharepoitype=identifier&sharepoi=E0007003%3A2U3\nID 4144690
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20270127T071500Z
+DTEND:20270127T090000Z
+UID:4102247--425816690-0@timeedit.com
+DTSTAMP:20270102T133914Z
+LAST-MODIFIED:20270102T133914Z
+URL:https://use.mazemap.com/?campusid=742&sharepoitype=identifier&sharepoi=
+ E0007003%3A2C.1
+SUMMARY:Sannolikhetslära och statistik: Föreläsning
+LOCATION:Lokal: C1
+DESCRIPTION:Kurs: Sannolikhetslära och statistik\, grundkurs \nLärare: Xi
+ angfeng Yang \nInformation: Lecture 5 \nUndervisningstyp: Föreläsning \n
+ Karta: https://use.mazemap.com/?campusid=742&sharepoitype=identifier&share
+ poi=E0007003%3A2C.1\nID 4102247
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20270129T121500Z
+DTEND:20270129T140000Z
+UID:4144697--425816690-0@timeedit.com
+DTSTAMP:20270102T133914Z
+LAST-MODIFIED:20270102T133914Z
+URL:https://use.mazemap.com/?campusid=742&sharepoitype=identifier&sharepoi=
+ E0007003%3A2R.18
+SUMMARY:Sannolikhetslära och statistik: Lektion
+LOCATION:Lokal: R18
+DESCRIPTION:Kurs: Sannolikhetslära och statistik\, grundkurs \nLärare: Ci
+ gdem Cengiz \nUndervisningstyp: Lektion \nKarta: https://use.mazemap.com/?
+ campusid=742&sharepoitype=identifier&sharepoi=E0007003%3A2R.18\nID 4144697
+END:VEVENT
+END:VCALENDAR

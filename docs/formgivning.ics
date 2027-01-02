@@ -1,0 +1,283 @@
+BEGIN:VCALENDAR
+X-WR-CALNAME:Formgivning
+VERSION:2.0
+METHOD:PUBLISH
+X-WR-CALDESC:Date limit 2026-12-14 - 2032-01-04
+X-PUBLISHED-TTL:PT20M
+CALSCALE:GREGORIAN
+PRODID:-//TimeEdit\\\, //TimeEdit//EN
+BEGIN:VEVENT
+DTSTART:20270119T071500Z
+DTEND:20270119T090000Z
+UID:4106200--425816690-0@timeedit.com
+DTSTAMP:20270102T133914Z
+LAST-MODIFIED:20270102T133914Z
+URL:https://use.mazemap.com/?campusid=742&sharepoitype=identifier&sharepoi=
+ E0007003%3A2C.3
+SUMMARY:Formgivning: Föreläsning
+LOCATION:Lokal: C3
+DESCRIPTION:Kurs: Formgivning \nLärare: Mats Nåbo \nInformation: Kursintr
+ oduktion\, intro organisk form och ytmodellering\, intro fordonsprojekt \n
+ Undervisningstyp: Föreläsning \nKarta: https://use.mazemap.com/?campusid
+ =742&sharepoitype=identifier&sharepoi=E0007003%3A2C.3\nID 4106200
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20270119T091500Z
+DTEND:20270119T110000Z
+UID:4135999--425816690-0@timeedit.com
+DTSTAMP:20270102T133914Z
+LAST-MODIFIED:20270102T133914Z
+URL:https://use.mazemap.com/?campusid=742&sharepoitype=identifier&sharepoi=
+ E0007001%3A2B%3A903
+SUMMARY:Formgivning: DATALAB
+LOCATION:Lokal: Bifrost \nLokal: Jotunheim \nLokal: Vanheim
+DESCRIPTION:Kurs: Formgivning \nInformation: Övningar ytmodellering \nUnde
+ rvisningstyp: Datalaboration \nKarta: https://use.mazemap.com/?campusid=74
+ 2&sharepoitype=identifier&sharepoi=E0007001%3A2B%3A903 \nKarta: https://us
+ e.mazemap.com/?campusid=742&sharepoitype=identifier&sharepoi=E0007001%3A2C
+ %3A847 \nKarta: https://use.mazemap.com/?campusid=742&sharepoitype=identif
+ ier&sharepoi=E0007001%3A2C%3A847B\nID 4135999
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20270120T091500Z
+DTEND:20270120T110000Z
+UID:4106201--425816690-0@timeedit.com
+DTSTAMP:20270102T133914Z
+LAST-MODIFIED:20270102T133914Z
+URL:https://use.mazemap.com/?campusid=742&sharepoitype=identifier&sharepoi=
+ E0007041%3A148a
+SUMMARY:Formgivning: Föreläsning
+LOCATION:Lokal: I:101
+DESCRIPTION:Kurs: Formgivning \nLärare: Anna Ingemark \nInformation: Desig
+ nhistoria \nUndervisningstyp: Föreläsning \nKarta: https://use.mazemap.c
+ om/?campusid=742&sharepoitype=identifier&sharepoi=E0007041%3A148a\nID 4106
+ 201
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20270120T121500Z
+DTEND:20270120T140000Z
+UID:4136002--425816690-0@timeedit.com
+DTSTAMP:20270102T133914Z
+LAST-MODIFIED:20270102T133914Z
+URL:https://use.mazemap.com/?campusid=742&sharepoitype=identifier&sharepoi=
+ E0007001%3A2C%3A852
+SUMMARY:Formgivning: DATALAB
+LOCATION:Lokal: Alfheim \nLokal: Jotunheim \nLokal: Vanheim
+DESCRIPTION:Kurs: Formgivning \nInformation: Övningar ytmodellering \nUnde
+ rvisningstyp: Datalaboration \nKarta: https://use.mazemap.com/?campusid=74
+ 2&sharepoitype=identifier&sharepoi=E0007001%3A2C%3A852 \nKarta: https://us
+ e.mazemap.com/?campusid=742&sharepoitype=identifier&sharepoi=E0007001%3A2C
+ %3A847 \nKarta: https://use.mazemap.com/?campusid=742&sharepoitype=identif
+ ier&sharepoi=E0007001%3A2C%3A847B\nID 4136002
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20270121T121500Z
+DTEND:20270121T140000Z
+UID:4136005--425816690-0@timeedit.com
+DTSTAMP:20270102T133914Z
+LAST-MODIFIED:20270102T133914Z
+URL:https://use.mazemap.com/?campusid=742&sharepoitype=identifier&sharepoi=
+ E0007001%3A3C%3A954
+SUMMARY:Formgivning: WSHOP
+LOCATION:Lokal: Dest
+DESCRIPTION:Kurs: Formgivning \nLärare: Mats Nåbo \nInformation: Halvklas
+ s B1 Ateljen kl 10:15 \nHalvklass B2 Desi2 kl 10:30 \nUndervisningstyp: Wo
+ rkshop \nKarta: https://use.mazemap.com/?campusid=742&sharepoitype=identif
+ ier&sharepoi=E0007001%3A3C%3A954\nID 4136005
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20270121T141500Z
+DTEND:20270121T160000Z
+UID:4136008--425816690-0@timeedit.com
+DTSTAMP:20270102T133914Z
+LAST-MODIFIED:20270102T133914Z
+URL:https://use.mazemap.com/?campusid=742&sharepoitype=identifier&sharepoi=
+ E0007001%3A3C%3A954
+SUMMARY:Formgivning: WSHOP
+LOCATION:Lokal: Dest
+DESCRIPTION:Kurs: Formgivning \nLärare: Mats Nåbo \nInformation: Halvklas
+ s B2 Ateljen kl 10:15 \nHalvklass B1 Desi2 kl 10:30 \nUndervisningstyp: Wo
+ rkshop \nKarta: https://use.mazemap.com/?campusid=742&sharepoitype=identif
+ ier&sharepoi=E0007001%3A3C%3A954\nID 4136008
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20270122T071500Z
+DTEND:20270122T090000Z
+UID:4136009--425816690-0@timeedit.com
+DTSTAMP:20270102T133914Z
+LAST-MODIFIED:20270102T133914Z
+URL:https://use.mazemap.com/?campusid=742&sharepoitype=identifier&sharepoi=
+ E0007001%3A2C%3A852
+SUMMARY:Formgivning: DATALAB
+LOCATION:Lokal: Alfheim \nLokal: Jotunheim \nLokal: Vanheim
+DESCRIPTION:Kurs: Formgivning \nLärare: Mats Nåbo \nInformation: fordonsp
+ rojekt \nUndervisningstyp: Datalaboration \nKarta: https://use.mazemap.com
+ /?campusid=742&sharepoitype=identifier&sharepoi=E0007001%3A2C%3A852 \nKart
+ a: https://use.mazemap.com/?campusid=742&sharepoitype=identifier&sharepoi=
+ E0007001%3A2C%3A847 \nKarta: https://use.mazemap.com/?campusid=742&sharepo
+ itype=identifier&sharepoi=E0007001%3A2C%3A847B\nID 4136009
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20270122T091500Z
+DTEND:20270122T110000Z
+UID:4136010--425816690-0@timeedit.com
+DTSTAMP:20270102T133914Z
+LAST-MODIFIED:20270102T133914Z
+URL:https://use.mazemap.com/?campusid=742&sharepoitype=identifier&sharepoi=
+ E0007001%3A2C%3A852
+SUMMARY:Formgivning: DATALAB
+LOCATION:Lokal: Alfheim \nLokal: Jotunheim \nLokal: Vanheim
+DESCRIPTION:Kurs: Formgivning \nLärare: Mats Nåbo \nInformation: fordonsp
+ rojekt \nUndervisningstyp: Datalaboration \nKarta: https://use.mazemap.com
+ /?campusid=742&sharepoitype=identifier&sharepoi=E0007001%3A2C%3A852 \nKart
+ a: https://use.mazemap.com/?campusid=742&sharepoitype=identifier&sharepoi=
+ E0007001%3A2C%3A847 \nKarta: https://use.mazemap.com/?campusid=742&sharepo
+ itype=identifier&sharepoi=E0007001%3A2C%3A847B\nID 4136010
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20270125T071500Z
+DTEND:20270125T090000Z
+UID:4106202--425816690-0@timeedit.com
+DTSTAMP:20270102T133914Z
+LAST-MODIFIED:20270102T133914Z
+URL:https://use.mazemap.com/?campusid=742&sharepoitype=identifier&sharepoi=
+ E0007011%3A102
+SUMMARY:Formgivning: Föreläsning
+LOCATION:Lokal: VAL1
+DESCRIPTION:Kurs: Formgivning \nLärare: Mats Nåbo \nInformation: Mer om y
+ tmodellering \nUndervisningstyp: Föreläsning \nKarta: https://use.mazema
+ p.com/?campusid=742&sharepoitype=identifier&sharepoi=E0007011%3A102\nID 41
+ 06202
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20270126T071500Z
+DTEND:20270126T090000Z
+UID:4136011--425816690-0@timeedit.com
+DTSTAMP:20270102T133914Z
+LAST-MODIFIED:20270102T133914Z
+URL:https://use.mazemap.com/?campusid=742&sharepoitype=identifier&sharepoi=
+ E0007001%3A2B%3A903
+SUMMARY:Formgivning: DATALAB
+LOCATION:Lokal: Bifrost \nLokal: Jotunheim \nLokal: Vanheim
+DESCRIPTION:Kurs: Formgivning \nLärare: Mats Nåbo \nInformation: fordonsp
+ rojekt \nUndervisningstyp: Datalaboration \nKarta: https://use.mazemap.com
+ /?campusid=742&sharepoitype=identifier&sharepoi=E0007001%3A2B%3A903 \nKart
+ a: https://use.mazemap.com/?campusid=742&sharepoitype=identifier&sharepoi=
+ E0007001%3A2C%3A847 \nKarta: https://use.mazemap.com/?campusid=742&sharepo
+ itype=identifier&sharepoi=E0007001%3A2C%3A847B\nID 4136011
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20270126T091500Z
+DTEND:20270126T110000Z
+UID:4136012--425816690-0@timeedit.com
+DTSTAMP:20270102T133914Z
+LAST-MODIFIED:20270102T133914Z
+URL:https://use.mazemap.com/?campusid=742&sharepoitype=identifier&sharepoi=
+ E0007001%3A2B%3A903
+SUMMARY:Formgivning: DATALAB
+LOCATION:Lokal: Bifrost \nLokal: Jotunheim \nLokal: Vanheim
+DESCRIPTION:Kurs: Formgivning \nInformation: fordonsprojekt \nUndervisnings
+ typ: Datalaboration \nKarta: https://use.mazemap.com/?campusid=742&sharepo
+ itype=identifier&sharepoi=E0007001%3A2B%3A903 \nKarta: https://use.mazemap
+ .com/?campusid=742&sharepoitype=identifier&sharepoi=E0007001%3A2C%3A847 \n
+ Karta: https://use.mazemap.com/?campusid=742&sharepoitype=identifier&share
+ poi=E0007001%3A2C%3A847B\nID 4136012
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20270127T091500Z
+DTEND:20270127T110000Z
+UID:4136015--425816690-0@timeedit.com
+DTSTAMP:20270102T133914Z
+LAST-MODIFIED:20270102T133914Z
+URL:https://use.mazemap.com/?campusid=742&sharepoitype=identifier&sharepoi=
+ E0007001%3A3C%3A954
+SUMMARY:Formgivning: WSHOP
+LOCATION:Lokal: Dest
+DESCRIPTION:Kurs: Formgivning \nLärare: Mats Nåbo \nUndervisningstyp: Wor
+ kshop \nKarta: https://use.mazemap.com/?campusid=742&sharepoitype=identifi
+ er&sharepoi=E0007001%3A3C%3A954\nID 4136015
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20270127T121500Z
+DTEND:20270127T140000Z
+UID:4106203--425816690-0@timeedit.com
+DTSTAMP:20270102T133914Z
+LAST-MODIFIED:20270102T133914Z
+URL:https://use.mazemap.com/?campusid=742&sharepoitype=identifier&sharepoi=
+ E0007001%3A2B%3A908
+SUMMARY:Formgivning: Föreläsning
+LOCATION:Lokal: A2
+DESCRIPTION:Kurs: Formgivning \nLärare: Anna Ingemark \nInformation: Desig
+ nhistoria \nUndervisningstyp: Föreläsning \nKarta: https://use.mazemap.c
+ om/?campusid=742&sharepoitype=identifier&sharepoi=E0007001%3A2B%3A908\nID 
+ 4106203
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20270128T121500Z
+DTEND:20270128T140000Z
+UID:4136017--425816690-0@timeedit.com
+DTSTAMP:20270102T133914Z
+LAST-MODIFIED:20270102T133914Z
+URL:https://use.mazemap.com/?campusid=742&sharepoitype=identifier&sharepoi=
+ E0007001%3A2C%3A847
+SUMMARY:Formgivning: DATALAB
+LOCATION:Lokal: Jotunheim \nLokal: Valhall \nLokal: Vanheim
+DESCRIPTION:Kurs: Formgivning \nInformation: fordonsprojekt \nUndervisnings
+ typ: Datalaboration \nKarta: https://use.mazemap.com/?campusid=742&sharepo
+ itype=identifier&sharepoi=E0007001%3A2C%3A847 \nKarta: https://use.mazemap
+ .com/?campusid=742&sharepoitype=identifier&sharepoi=E0007001%3A2B%3A923 \n
+ Karta: https://use.mazemap.com/?campusid=742&sharepoitype=identifier&share
+ poi=E0007001%3A2C%3A847B\nID 4136017
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20270128T141500Z
+DTEND:20270128T160000Z
+UID:4136018--425816690-0@timeedit.com
+DTSTAMP:20270102T133914Z
+LAST-MODIFIED:20270102T133914Z
+URL:https://use.mazemap.com/?campusid=742&sharepoitype=identifier&sharepoi=
+ E0007001%3A2C%3A847
+SUMMARY:Formgivning: DATALAB
+LOCATION:Lokal: Jotunheim \nLokal: Valhall \nLokal: Vanheim
+DESCRIPTION:Kurs: Formgivning \nLärare: Mats Nåbo \nInformation: fordonsp
+ rojekt \nUndervisningstyp: Datalaboration \nKarta: https://use.mazemap.com
+ /?campusid=742&sharepoitype=identifier&sharepoi=E0007001%3A2C%3A847 \nKart
+ a: https://use.mazemap.com/?campusid=742&sharepoitype=identifier&sharepoi=
+ E0007001%3A2B%3A923 \nKarta: https://use.mazemap.com/?campusid=742&sharepo
+ itype=identifier&sharepoi=E0007001%3A2C%3A847B\nID 4136018
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20270129T071500Z
+DTEND:20270129T090000Z
+UID:4136019--425816690-0@timeedit.com
+DTSTAMP:20270102T133914Z
+LAST-MODIFIED:20270102T133914Z
+URL:https://use.mazemap.com/?campusid=742&sharepoitype=identifier&sharepoi=
+ E0007001%3A2C%3A852
+SUMMARY:Formgivning: DATALAB
+LOCATION:Lokal: Alfheim \nLokal: Jotunheim \nLokal: Vanheim
+DESCRIPTION:Kurs: Formgivning \nLärare: Mats Nåbo \nInformation: fordonsp
+ rojekt \nUndervisningstyp: Datalaboration \nKarta: https://use.mazemap.com
+ /?campusid=742&sharepoitype=identifier&sharepoi=E0007001%3A2C%3A852 \nKart
+ a: https://use.mazemap.com/?campusid=742&sharepoitype=identifier&sharepoi=
+ E0007001%3A2C%3A847 \nKarta: https://use.mazemap.com/?campusid=742&sharepo
+ itype=identifier&sharepoi=E0007001%3A2C%3A847B\nID 4136019
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20270129T091500Z
+DTEND:20270129T110000Z
+UID:4136020--425816690-0@timeedit.com
+DTSTAMP:20270102T133914Z
+LAST-MODIFIED:20270102T133914Z
+URL:https://use.mazemap.com/?campusid=742&sharepoitype=identifier&sharepoi=
+ E0007001%3A2C%3A852
+SUMMARY:Formgivning: DATALAB
+LOCATION:Lokal: Alfheim \nLokal: Jotunheim \nLokal: Vanheim
+DESCRIPTION:Kurs: Formgivning \nLärare: Mats Nåbo \nInformation: fordonsp
+ rojekt \nUndervisningstyp: Datalaboration \nKarta: https://use.mazemap.com
+ /?campusid=742&sharepoitype=identifier&sharepoi=E0007001%3A2C%3A852 \nKart
+ a: https://use.mazemap.com/?campusid=742&sharepoitype=identifier&sharepoi=
+ E0007001%3A2C%3A847 \nKarta: https://use.mazemap.com/?campusid=742&sharepo
+ itype=identifier&sharepoi=E0007001%3A2C%3A847B\nID 4136020
+END:VEVENT
+END:VCALENDAR

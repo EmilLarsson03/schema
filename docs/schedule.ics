@@ -1,7 +1,7 @@
 BEGIN:VCALENDAR
 VERSION:2.0
 METHOD:PUBLISH
-X-WR-CALNAME:TimeEdit-DPU2.b\, CIV ING UTB DESIGN OCH PRODUKTUT...-20261101
+X-WR-CALNAME:TimeEdit-DPU2.b\, CIV ING UTB DESIGN OCH PRODUKTUT...-20270101
 X-WR-CALDESC:Date limit 2026-12-14 - 2032-01-04
 X-PUBLISHED-TTL:PT20M
 CALSCALE:GREGORIAN
@@ -10,8 +10,8 @@ BEGIN:VEVENT
 DTSTART:20270118T071500Z
 DTEND:20270118T090000Z
 UID:4103812--425816690-0@timeedit.com
-DTSTAMP:20270102T125555Z
-LAST-MODIFIED:20270102T125555Z
+DTSTAMP:20270102T133914Z
+LAST-MODIFIED:20270102T133914Z
 URL:https://use.mazemap.com/?campusid=742&sharepoitype=identifier&sharepoi=
  E0007041%3A148a
 SUMMARY:TSRT04\, FÖ\, MED2\, I2\, M2\, EMM2\, DPU2
@@ -24,8 +24,8 @@ BEGIN:VEVENT
 DTSTART:20270118T091500Z
 DTEND:20270118T110000Z
 UID:4109634--425816690-0@timeedit.com
-DTSTAMP:20270102T125555Z
-LAST-MODIFIED:20270102T125555Z
+DTSTAMP:20270102T133914Z
+LAST-MODIFIED:20270102T133914Z
 URL:https://use.mazemap.com/?campusid=742&sharepoitype=identifier&sharepoi=
  E0007003%3A2C4
 SUMMARY:TMPS34\, TMPT06\, SE\, MI1\, DPU2
@@ -39,11 +39,11 @@ BEGIN:VEVENT
 DTSTART:20270118T121500Z
 DTEND:20270118T140000Z
 UID:4102242--425816690-0@timeedit.com
-DTSTAMP:20270102T125555Z
-LAST-MODIFIED:20270102T125555Z
+DTSTAMP:20270102T133914Z
+LAST-MODIFIED:20270102T133914Z
 URL:https://use.mazemap.com/?campusid=742&sharepoitype=identifier&sharepoi=
  E0007003%3A2C.2
-SUMMARY:TAMS11\, FÖ\, DI2\, DPU2\, KB3ci
+SUMMARY:Sannolikhetslära och statistik: Föreläsning
 LOCATION:Lokal: C2
 DESCRIPTION:Kurs: Sannolikhetslära och statistik\, grundkurs \nLärare: Xi
  angfeng Yang \nInformation: Lecture 1 (for DI2\, DPU2\, and KB3ci) \nUnder
@@ -54,11 +54,11 @@ BEGIN:VEVENT
 DTSTART:20270119T071500Z
 DTEND:20270119T090000Z
 UID:4106200--425816690-0@timeedit.com
-DTSTAMP:20270102T125555Z
-LAST-MODIFIED:20270102T125555Z
+DTSTAMP:20270102T133914Z
+LAST-MODIFIED:20270102T133914Z
 URL:https://use.mazemap.com/?campusid=742&sharepoitype=identifier&sharepoi=
  E0007003%3A2C.3
-SUMMARY:TMPR11\, FÖ\, DPU2
+SUMMARY:Formgivning: Föreläsning
 LOCATION:Lokal: C3
 DESCRIPTION:Kurs: Formgivning \nLärare: Mats Nåbo \nInformation: Kursintr
  oduktion\, intro organisk form och ytmodellering\, intro fordonsprojekt \n
@@ -69,11 +69,11 @@ BEGIN:VEVENT
 DTSTART:20270119T091500Z
 DTEND:20270119T110000Z
 UID:4135999--425816690-0@timeedit.com
-DTSTAMP:20270102T125555Z
-LAST-MODIFIED:20270102T125555Z
+DTSTAMP:20270102T133914Z
+LAST-MODIFIED:20270102T133914Z
 URL:https://use.mazemap.com/?campusid=742&sharepoitype=identifier&sharepoi=
  E0007001%3A2B%3A903
-SUMMARY:TMPR11\, DATALAB\, DPU2.b\, DPU2.c
+SUMMARY:Formgivning: DATALAB
 LOCATION:Lokal: Bifrost \nLokal: Jotunheim \nLokal: Vanheim
 DESCRIPTION:Kurs: Formgivning \nInformation: Övningar ytmodellering \nUnde
  rvisningstyp: Datalaboration \nKarta: https://use.mazemap.com/?campusid=74
@@ -86,8 +86,8 @@ BEGIN:VEVENT
 DTSTART:20270119T121500Z
 DTEND:20270119T140000Z
 UID:4109635--425816690-0@timeedit.com
-DTSTAMP:20270102T125555Z
-LAST-MODIFIED:20270102T125555Z
+DTSTAMP:20270102T133914Z
+LAST-MODIFIED:20270102T133914Z
 URL:https://use.mazemap.com/?campusid=742&sharepoitype=identifier&sharepoi=
  E0007001%3A2C%3A872
 SUMMARY:TMPS34\, TMPT06\, FÖ\, MI1\, DPU2
@@ -102,11 +102,11 @@ BEGIN:VEVENT
 DTSTART:20270120T071500Z
 DTEND:20270120T090000Z
 UID:4102244--425816690-0@timeedit.com
-DTSTAMP:20270102T125555Z
-LAST-MODIFIED:20270102T125555Z
+DTSTAMP:20270102T133914Z
+LAST-MODIFIED:20270102T133914Z
 URL:https://use.mazemap.com/?campusid=742&sharepoitype=identifier&sharepoi=
  E0007003%3A2C.1
-SUMMARY:TAMS11\, FÖ\, DI2\, M2\, CS1\, TB2\, DPU2\, KB3ci
+SUMMARY:Sannolikhetslära och statistik: Föreläsning
 LOCATION:Lokal: C1
 DESCRIPTION:Kurs: Sannolikhetslära och statistik\, grundkurs \nLärare: Xi
  angfeng Yang \nInformation: Lecture 2 \nUndervisningstyp: Föreläsning \n
@@ -117,11 +117,11 @@ BEGIN:VEVENT
 DTSTART:20270120T091500Z
 DTEND:20270120T110000Z
 UID:4106201--425816690-0@timeedit.com
-DTSTAMP:20270102T125555Z
-LAST-MODIFIED:20270102T125555Z
+DTSTAMP:20270102T133914Z
+LAST-MODIFIED:20270102T133914Z
 URL:https://use.mazemap.com/?campusid=742&sharepoitype=identifier&sharepoi=
  E0007041%3A148a
-SUMMARY:TMPR11\, FÖ\, DPU2
+SUMMARY:Formgivning: Föreläsning
 LOCATION:Lokal: I:101
 DESCRIPTION:Kurs: Formgivning \nLärare: Anna Ingemark \nInformation: Desig
  nhistoria \nUndervisningstyp: Föreläsning \nKarta: https://use.mazemap.c
@@ -132,11 +132,11 @@ BEGIN:VEVENT
 DTSTART:20270120T121500Z
 DTEND:20270120T140000Z
 UID:4136002--425816690-0@timeedit.com
-DTSTAMP:20270102T125555Z
-LAST-MODIFIED:20270102T125555Z
+DTSTAMP:20270102T133914Z
+LAST-MODIFIED:20270102T133914Z
 URL:https://use.mazemap.com/?campusid=742&sharepoitype=identifier&sharepoi=
  E0007001%3A2C%3A852
-SUMMARY:TMPR11\, DATALAB\, DPU2.b\, DPU2.c
+SUMMARY:Formgivning: DATALAB
 LOCATION:Lokal: Alfheim \nLokal: Jotunheim \nLokal: Vanheim
 DESCRIPTION:Kurs: Formgivning \nInformation: Övningar ytmodellering \nUnde
  rvisningstyp: Datalaboration \nKarta: https://use.mazemap.com/?campusid=74
@@ -149,8 +149,8 @@ BEGIN:VEVENT
 DTSTART:20270120T121500Z
 DTEND:20270120T140000Z
 UID:4166759--425816690-0@timeedit.com
-DTSTAMP:20270102T125555Z
-LAST-MODIFIED:20270102T125555Z
+DTSTAMP:20270102T133914Z
+LAST-MODIFIED:20270102T133914Z
 URL:https://use.mazemap.com/?campusid=742&sharepoitype=identifier&sharepoi=
  E0007002%3A2C%3A501B
 SUMMARY:TSRT04\, LE\, MED2\, I2\, M2\, EMM2\, DPU2\, Grupp A
@@ -165,8 +165,8 @@ BEGIN:VEVENT
 DTSTART:20270120T121500Z
 DTEND:20270120T140000Z
 UID:4166760--425816690-0@timeedit.com
-DTSTAMP:20270102T125555Z
-LAST-MODIFIED:20270102T125555Z
+DTSTAMP:20270102T133914Z
+LAST-MODIFIED:20270102T133914Z
 URL:https://use.mazemap.com/?campusid=742&sharepoitype=identifier&sharepoi=
  E0007002%3A2D%3A532
 SUMMARY:TSRT04\, LE\, MED2\, I2\, M2\, EMM2\, DPU2\, Grupp B
@@ -179,8 +179,8 @@ BEGIN:VEVENT
 DTSTART:20270120T121500Z
 DTEND:20270120T140000Z
 UID:4166761--425816690-0@timeedit.com
-DTSTAMP:20270102T125555Z
-LAST-MODIFIED:20270102T125555Z
+DTSTAMP:20270102T133914Z
+LAST-MODIFIED:20270102T133914Z
 URL:https://use.mazemap.com/?campusid=742&sharepoitype=identifier&sharepoi=
  E0007002%3A3C%3A469
 SUMMARY:TSRT04\, LE\, MED2\, I2\, M2\, EMM2\, DPU2\, Grupp C
@@ -195,8 +195,8 @@ BEGIN:VEVENT
 DTSTART:20270120T121500Z
 DTEND:20270120T140000Z
 UID:4166762--425816690-0@timeedit.com
-DTSTAMP:20270102T125555Z
-LAST-MODIFIED:20270102T125555Z
+DTSTAMP:20270102T133914Z
+LAST-MODIFIED:20270102T133914Z
 URL:https://use.mazemap.com/?campusid=742&sharepoitype=identifier&sharepoi=
  E0007002%3A3B%3A461F
 SUMMARY:TSRT04\, LE\, MED2\, I2\, M2\, EMM2\, DPU2\, Grupp D
@@ -210,8 +210,8 @@ BEGIN:VEVENT
 DTSTART:20270121T071500Z
 DTEND:20270121T090000Z
 UID:4109636--425816690-0@timeedit.com
-DTSTAMP:20270102T125555Z
-LAST-MODIFIED:20270102T125555Z
+DTSTAMP:20270102T133914Z
+LAST-MODIFIED:20270102T133914Z
 URL:https://use.mazemap.com/?campusid=742&sharepoitype=identifier&sharepoi=
  E0007003%3A2C.1
 SUMMARY:TMPS34\, TMPT06\, FÖ\, MI1\, DPU2
@@ -226,11 +226,11 @@ BEGIN:VEVENT
 DTSTART:20270121T121500Z
 DTEND:20270121T140000Z
 UID:4136005--425816690-0@timeedit.com
-DTSTAMP:20270102T125555Z
-LAST-MODIFIED:20270102T125555Z
+DTSTAMP:20270102T133914Z
+LAST-MODIFIED:20270102T133914Z
 URL:https://use.mazemap.com/?campusid=742&sharepoitype=identifier&sharepoi=
  E0007001%3A3C%3A954
-SUMMARY:TMPR11\, WSHOP\, DPU2.b
+SUMMARY:Formgivning: WSHOP
 LOCATION:Lokal: Dest
 DESCRIPTION:Kurs: Formgivning \nLärare: Mats Nåbo \nInformation: Halvklas
  s B1 Ateljen kl 10:15 \nHalvklass B2 Desi2 kl 10:30 \nUndervisningstyp: Wo
@@ -241,11 +241,11 @@ BEGIN:VEVENT
 DTSTART:20270121T141500Z
 DTEND:20270121T160000Z
 UID:4136008--425816690-0@timeedit.com
-DTSTAMP:20270102T125555Z
-LAST-MODIFIED:20270102T125555Z
+DTSTAMP:20270102T133914Z
+LAST-MODIFIED:20270102T133914Z
 URL:https://use.mazemap.com/?campusid=742&sharepoitype=identifier&sharepoi=
  E0007001%3A3C%3A954
-SUMMARY:TMPR11\, WSHOP\, DPU2.b
+SUMMARY:Formgivning: WSHOP
 LOCATION:Lokal: Dest
 DESCRIPTION:Kurs: Formgivning \nLärare: Mats Nåbo \nInformation: Halvklas
  s B2 Ateljen kl 10:15 \nHalvklass B1 Desi2 kl 10:30 \nUndervisningstyp: Wo
@@ -256,11 +256,11 @@ BEGIN:VEVENT
 DTSTART:20270122T071500Z
 DTEND:20270122T090000Z
 UID:4136009--425816690-0@timeedit.com
-DTSTAMP:20270102T125555Z
-LAST-MODIFIED:20270102T125555Z
+DTSTAMP:20270102T133914Z
+LAST-MODIFIED:20270102T133914Z
 URL:https://use.mazemap.com/?campusid=742&sharepoitype=identifier&sharepoi=
  E0007001%3A2C%3A852
-SUMMARY:TMPR11\, DATALAB\, DPU2.a\, DPU2.b\, DPU2.c
+SUMMARY:Formgivning: DATALAB
 LOCATION:Lokal: Alfheim \nLokal: Jotunheim \nLokal: Vanheim
 DESCRIPTION:Kurs: Formgivning \nLärare: Mats Nåbo \nInformation: fordonsp
  rojekt \nUndervisningstyp: Datalaboration \nKarta: https://use.mazemap.com
@@ -273,11 +273,11 @@ BEGIN:VEVENT
 DTSTART:20270122T091500Z
 DTEND:20270122T110000Z
 UID:4136010--425816690-0@timeedit.com
-DTSTAMP:20270102T125555Z
-LAST-MODIFIED:20270102T125555Z
+DTSTAMP:20270102T133914Z
+LAST-MODIFIED:20270102T133914Z
 URL:https://use.mazemap.com/?campusid=742&sharepoitype=identifier&sharepoi=
  E0007001%3A2C%3A852
-SUMMARY:TMPR11\, DATALAB\, DPU2.a\, DPU2.b\, DPU2.c
+SUMMARY:Formgivning: DATALAB
 LOCATION:Lokal: Alfheim \nLokal: Jotunheim \nLokal: Vanheim
 DESCRIPTION:Kurs: Formgivning \nLärare: Mats Nåbo \nInformation: fordonsp
  rojekt \nUndervisningstyp: Datalaboration \nKarta: https://use.mazemap.com
@@ -290,15 +290,310 @@ BEGIN:VEVENT
 DTSTART:20270122T121500Z
 DTEND:20270122T140000Z
 UID:4102245--425816690-0@timeedit.com
-DTSTAMP:20270102T125555Z
-LAST-MODIFIED:20270102T125555Z
+DTSTAMP:20270102T133914Z
+LAST-MODIFIED:20270102T133914Z
 URL:https://use.mazemap.com/?campusid=742&sharepoitype=identifier&sharepoi=
  E0007003%3A2C.1
-SUMMARY:TAMS11\, FÖ\, DI2\, M2\, CS1\, TB2\, DPU2\, KB3ci
+SUMMARY:Sannolikhetslära och statistik: Föreläsning
 LOCATION:Lokal: C1
 DESCRIPTION:Kurs: Sannolikhetslära och statistik\, grundkurs \nLärare: Xi
  angfeng Yang \nInformation: Lecture 3 \nUndervisningstyp: Föreläsning \n
  Karta: https://use.mazemap.com/?campusid=742&sharepoitype=identifier&share
  poi=E0007003%3A2C.1\nID 4102245
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20270125T071500Z
+DTEND:20270125T090000Z
+UID:4106202--425816690-0@timeedit.com
+DTSTAMP:20270102T133914Z
+LAST-MODIFIED:20270102T133914Z
+URL:https://use.mazemap.com/?campusid=742&sharepoitype=identifier&sharepoi=
+ E0007011%3A102
+SUMMARY:Formgivning: Föreläsning
+LOCATION:Lokal: VAL1
+DESCRIPTION:Kurs: Formgivning \nLärare: Mats Nåbo \nInformation: Mer om y
+ tmodellering \nUndervisningstyp: Föreläsning \nKarta: https://use.mazema
+ p.com/?campusid=742&sharepoitype=identifier&sharepoi=E0007011%3A102\nID 41
+ 06202
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20270125T121500Z
+DTEND:20270125T140000Z
+UID:4102246--425816690-0@timeedit.com
+DTSTAMP:20270102T133914Z
+LAST-MODIFIED:20270102T133914Z
+URL:https://use.mazemap.com/?campusid=742&sharepoitype=identifier&sharepoi=
+ E0007003%3A2C.1
+SUMMARY:Sannolikhetslära och statistik: Föreläsning
+LOCATION:Lokal: C1
+DESCRIPTION:Kurs: Sannolikhetslära och statistik\, grundkurs \nLärare: Xi
+ angfeng Yang \nInformation: Lecture 4 \nUndervisningstyp: Föreläsning \n
+ Karta: https://use.mazemap.com/?campusid=742&sharepoitype=identifier&share
+ poi=E0007003%3A2C.1\nID 4102246
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20270125T141500Z
+DTEND:20270125T160000Z
+UID:4144690--425816690-0@timeedit.com
+DTSTAMP:20270102T133914Z
+LAST-MODIFIED:20270102T133914Z
+URL:https://use.mazemap.com/?campusid=742&sharepoitype=identifier&sharepoi=
+ E0007003%3A2U3
+SUMMARY:Sannolikhetslära och statistik: Lektion
+LOCATION:Lokal: U3
+DESCRIPTION:Kurs: Sannolikhetslära och statistik\, grundkurs \nLärare: Ci
+ gdem Cengiz \nUndervisningstyp: Lektion \nKarta: https://use.mazemap.com/?
+ campusid=742&sharepoitype=identifier&sharepoi=E0007003%3A2U3\nID 4144690
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20270126T071500Z
+DTEND:20270126T090000Z
+UID:4136011--425816690-0@timeedit.com
+DTSTAMP:20270102T133914Z
+LAST-MODIFIED:20270102T133914Z
+URL:https://use.mazemap.com/?campusid=742&sharepoitype=identifier&sharepoi=
+ E0007001%3A2B%3A903
+SUMMARY:Formgivning: DATALAB
+LOCATION:Lokal: Bifrost \nLokal: Jotunheim \nLokal: Vanheim
+DESCRIPTION:Kurs: Formgivning \nLärare: Mats Nåbo \nInformation: fordonsp
+ rojekt \nUndervisningstyp: Datalaboration \nKarta: https://use.mazemap.com
+ /?campusid=742&sharepoitype=identifier&sharepoi=E0007001%3A2B%3A903 \nKart
+ a: https://use.mazemap.com/?campusid=742&sharepoitype=identifier&sharepoi=
+ E0007001%3A2C%3A847 \nKarta: https://use.mazemap.com/?campusid=742&sharepo
+ itype=identifier&sharepoi=E0007001%3A2C%3A847B\nID 4136011
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20270126T091500Z
+DTEND:20270126T110000Z
+UID:4136012--425816690-0@timeedit.com
+DTSTAMP:20270102T133914Z
+LAST-MODIFIED:20270102T133914Z
+URL:https://use.mazemap.com/?campusid=742&sharepoitype=identifier&sharepoi=
+ E0007001%3A2B%3A903
+SUMMARY:Formgivning: DATALAB
+LOCATION:Lokal: Bifrost \nLokal: Jotunheim \nLokal: Vanheim
+DESCRIPTION:Kurs: Formgivning \nInformation: fordonsprojekt \nUndervisnings
+ typ: Datalaboration \nKarta: https://use.mazemap.com/?campusid=742&sharepo
+ itype=identifier&sharepoi=E0007001%3A2B%3A903 \nKarta: https://use.mazemap
+ .com/?campusid=742&sharepoitype=identifier&sharepoi=E0007001%3A2C%3A847 \n
+ Karta: https://use.mazemap.com/?campusid=742&sharepoitype=identifier&share
+ poi=E0007001%3A2C%3A847B\nID 4136012
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20270126T121500Z
+DTEND:20270126T140000Z
+UID:4109637--425816690-0@timeedit.com
+DTSTAMP:20270102T133914Z
+LAST-MODIFIED:20270102T133914Z
+URL:https://use.mazemap.com/?campusid=742&sharepoitype=identifier&sharepoi=
+ E0007001%3A2C%3A872
+SUMMARY:TMPS34\, TMPT06\, FÖ\, MI1\, DPU2
+LOCATION:Lokal: A1
+DESCRIPTION:Kurs: Tillverkningsteknik \nKurs: Produktionsteknik för design
+  och produktutveckling \nLärare: Victor Engmark \nInformation: Lokal: Kug
+ gen \nFÖ3: Plastisk Bearbetning Del 1 \nUndervisningstyp: Föreläsning \
+ nKarta: https://use.mazemap.com/?campusid=742&sharepoitype=identifier&shar
+ epoi=E0007001%3A2C%3A872\nID 4109637
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20270127T071500Z
+DTEND:20270127T090000Z
+UID:4102247--425816690-0@timeedit.com
+DTSTAMP:20270102T133914Z
+LAST-MODIFIED:20270102T133914Z
+URL:https://use.mazemap.com/?campusid=742&sharepoitype=identifier&sharepoi=
+ E0007003%3A2C.1
+SUMMARY:Sannolikhetslära och statistik: Föreläsning
+LOCATION:Lokal: C1
+DESCRIPTION:Kurs: Sannolikhetslära och statistik\, grundkurs \nLärare: Xi
+ angfeng Yang \nInformation: Lecture 5 \nUndervisningstyp: Föreläsning \n
+ Karta: https://use.mazemap.com/?campusid=742&sharepoitype=identifier&share
+ poi=E0007003%3A2C.1\nID 4102247
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20270127T091500Z
+DTEND:20270127T110000Z
+UID:4136015--425816690-0@timeedit.com
+DTSTAMP:20270102T133914Z
+LAST-MODIFIED:20270102T133914Z
+URL:https://use.mazemap.com/?campusid=742&sharepoitype=identifier&sharepoi=
+ E0007001%3A3C%3A954
+SUMMARY:Formgivning: WSHOP
+LOCATION:Lokal: Dest
+DESCRIPTION:Kurs: Formgivning \nLärare: Mats Nåbo \nUndervisningstyp: Wor
+ kshop \nKarta: https://use.mazemap.com/?campusid=742&sharepoitype=identifi
+ er&sharepoi=E0007001%3A3C%3A954\nID 4136015
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20270127T121500Z
+DTEND:20270127T140000Z
+UID:4106203--425816690-0@timeedit.com
+DTSTAMP:20270102T133914Z
+LAST-MODIFIED:20270102T133914Z
+URL:https://use.mazemap.com/?campusid=742&sharepoitype=identifier&sharepoi=
+ E0007001%3A2B%3A908
+SUMMARY:Formgivning: Föreläsning
+LOCATION:Lokal: A2
+DESCRIPTION:Kurs: Formgivning \nLärare: Anna Ingemark \nInformation: Desig
+ nhistoria \nUndervisningstyp: Föreläsning \nKarta: https://use.mazemap.c
+ om/?campusid=742&sharepoitype=identifier&sharepoi=E0007001%3A2B%3A908\nID 
+ 4106203
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20270127T141500Z
+DTEND:20270127T160000Z
+UID:4166763--425816690-0@timeedit.com
+DTSTAMP:20270102T133914Z
+LAST-MODIFIED:20270102T133914Z
+URL:https://use.mazemap.com/?campusid=742&sharepoitype=identifier&sharepoi=
+ E0007002%3A3C%3A472
+SUMMARY:TSRT04\, LE\, MED2\, I2\, M2\, EMM2\, DPU2\, Grupp A
+LOCATION:Lokal: SU15/16
+DESCRIPTION:Kurs: Introduktionskurs i Matlab \nLärare: Shipeng Liu \nUnder
+ visningstyp: Lektion \nKarta: https://use.mazemap.com/?campusid=742&sharep
+ oitype=identifier&sharepoi=E0007002%3A3C%3A472\nID 4166763
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20270127T141500Z
+DTEND:20270127T160000Z
+UID:4166764--425816690-0@timeedit.com
+DTSTAMP:20270102T133914Z
+LAST-MODIFIED:20270102T133914Z
+URL:https://use.mazemap.com/?campusid=742&sharepoitype=identifier&sharepoi=
+ E0007002%3A3C%3A484
+SUMMARY:TSRT04\, LE\, MED2\, I2\, M2\, EMM2\, DPU2\, Grupp B
+LOCATION:Lokal: SU17/18
+DESCRIPTION:Kurs: Introduktionskurs i Matlab \nLärare: Garima Garima \nUnd
+ ervisningstyp: Lektion \nKarta: https://use.mazemap.com/?campusid=742&shar
+ epoitype=identifier&sharepoi=E0007002%3A3C%3A484\nID 4166764
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20270127T141500Z
+DTEND:20270127T160000Z
+UID:4166765--425816690-0@timeedit.com
+DTSTAMP:20270102T133914Z
+LAST-MODIFIED:20270102T133914Z
+URL:https://use.mazemap.com/?campusid=742&sharepoitype=identifier&sharepoi=
+ E0007002%3A3D%3A468
+SUMMARY:TSRT04\, LE\, MED2\, I2\, M2\, EMM2\, DPU2\, Grupp C
+LOCATION:Lokal: SU10 \nLokal: SU11
+DESCRIPTION:Kurs: Introduktionskurs i Matlab \nLärare: Siying Chen \nUnder
+ visningstyp: Lektion \nKarta: https://use.mazemap.com/?campusid=742&sharep
+ oitype=identifier&sharepoi=E0007002%3A3D%3A468 \nKarta: https://use.mazema
+ p.com/?campusid=742&sharepoitype=identifier&sharepoi=E0007002%3A3C%3A469\n
+ ID 4166765
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20270127T141500Z
+DTEND:20270127T160000Z
+UID:4166766--425816690-0@timeedit.com
+DTSTAMP:20270102T133914Z
+LAST-MODIFIED:20270102T133914Z
+URL:https://use.mazemap.com/?campusid=742&sharepoitype=identifier&sharepoi=
+ E0007002%3A2C%3A447
+SUMMARY:TSRT04\, LE\, MED2\, I2\, M2\, EMM2\, DPU2\, Grupp D
+LOCATION:Lokal: SU00 \nLokal: SU01
+DESCRIPTION:Kurs: Introduktionskurs i Matlab \nUndervisningstyp: Lektion \n
+ Karta: https://use.mazemap.com/?campusid=742&sharepoitype=identifier&share
+ poi=E0007002%3A2C%3A447 \nKarta: https://use.mazemap.com/?campusid=742&sha
+ repoitype=identifier&sharepoi=E0007002%3A2D%3A446\nID 4166766
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20270128T071500Z
+DTEND:20270128T090000Z
+UID:4109638--425816690-0@timeedit.com
+DTSTAMP:20270102T133914Z
+LAST-MODIFIED:20270102T133914Z
+URL:https://use.mazemap.com/?campusid=742&sharepoitype=identifier&sharepoi=
+ E0007001%3A2B%3A908
+SUMMARY:TMPS34\, TMPT06\, FÖ\, MI1\, DPU2
+LOCATION:Lokal: A2
+DESCRIPTION:Kurs: Tillverkningsteknik \nKurs: Produktionsteknik för design
+  och produktutveckling \nLärare: Victor Engmark \nInformation: FÖ4: Plas
+ tisk Bearbetning Del 2 \nUndervisningstyp: Föreläsning \nKarta: https://
+ use.mazemap.com/?campusid=742&sharepoitype=identifier&sharepoi=E0007001%3A
+ 2B%3A908\nID 4109638
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20270128T121500Z
+DTEND:20270128T140000Z
+UID:4136017--425816690-0@timeedit.com
+DTSTAMP:20270102T133914Z
+LAST-MODIFIED:20270102T133914Z
+URL:https://use.mazemap.com/?campusid=742&sharepoitype=identifier&sharepoi=
+ E0007001%3A2C%3A847
+SUMMARY:Formgivning: DATALAB
+LOCATION:Lokal: Jotunheim \nLokal: Valhall \nLokal: Vanheim
+DESCRIPTION:Kurs: Formgivning \nInformation: fordonsprojekt \nUndervisnings
+ typ: Datalaboration \nKarta: https://use.mazemap.com/?campusid=742&sharepo
+ itype=identifier&sharepoi=E0007001%3A2C%3A847 \nKarta: https://use.mazemap
+ .com/?campusid=742&sharepoitype=identifier&sharepoi=E0007001%3A2B%3A923 \n
+ Karta: https://use.mazemap.com/?campusid=742&sharepoitype=identifier&share
+ poi=E0007001%3A2C%3A847B\nID 4136017
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20270128T141500Z
+DTEND:20270128T160000Z
+UID:4136018--425816690-0@timeedit.com
+DTSTAMP:20270102T133914Z
+LAST-MODIFIED:20270102T133914Z
+URL:https://use.mazemap.com/?campusid=742&sharepoitype=identifier&sharepoi=
+ E0007001%3A2C%3A847
+SUMMARY:Formgivning: DATALAB
+LOCATION:Lokal: Jotunheim \nLokal: Valhall \nLokal: Vanheim
+DESCRIPTION:Kurs: Formgivning \nLärare: Mats Nåbo \nInformation: fordonsp
+ rojekt \nUndervisningstyp: Datalaboration \nKarta: https://use.mazemap.com
+ /?campusid=742&sharepoitype=identifier&sharepoi=E0007001%3A2C%3A847 \nKart
+ a: https://use.mazemap.com/?campusid=742&sharepoitype=identifier&sharepoi=
+ E0007001%3A2B%3A923 \nKarta: https://use.mazemap.com/?campusid=742&sharepo
+ itype=identifier&sharepoi=E0007001%3A2C%3A847B\nID 4136018
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20270129T071500Z
+DTEND:20270129T090000Z
+UID:4136019--425816690-0@timeedit.com
+DTSTAMP:20270102T133914Z
+LAST-MODIFIED:20270102T133914Z
+URL:https://use.mazemap.com/?campusid=742&sharepoitype=identifier&sharepoi=
+ E0007001%3A2C%3A852
+SUMMARY:Formgivning: DATALAB
+LOCATION:Lokal: Alfheim \nLokal: Jotunheim \nLokal: Vanheim
+DESCRIPTION:Kurs: Formgivning \nLärare: Mats Nåbo \nInformation: fordonsp
+ rojekt \nUndervisningstyp: Datalaboration \nKarta: https://use.mazemap.com
+ /?campusid=742&sharepoitype=identifier&sharepoi=E0007001%3A2C%3A852 \nKart
+ a: https://use.mazemap.com/?campusid=742&sharepoitype=identifier&sharepoi=
+ E0007001%3A2C%3A847 \nKarta: https://use.mazemap.com/?campusid=742&sharepo
+ itype=identifier&sharepoi=E0007001%3A2C%3A847B\nID 4136019
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20270129T091500Z
+DTEND:20270129T110000Z
+UID:4136020--425816690-0@timeedit.com
+DTSTAMP:20270102T133914Z
+LAST-MODIFIED:20270102T133914Z
+URL:https://use.mazemap.com/?campusid=742&sharepoitype=identifier&sharepoi=
+ E0007001%3A2C%3A852
+SUMMARY:Formgivning: DATALAB
+LOCATION:Lokal: Alfheim \nLokal: Jotunheim \nLokal: Vanheim
+DESCRIPTION:Kurs: Formgivning \nLärare: Mats Nåbo \nInformation: fordonsp
+ rojekt \nUndervisningstyp: Datalaboration \nKarta: https://use.mazemap.com
+ /?campusid=742&sharepoitype=identifier&sharepoi=E0007001%3A2C%3A852 \nKart
+ a: https://use.mazemap.com/?campusid=742&sharepoitype=identifier&sharepoi=
+ E0007001%3A2C%3A847 \nKarta: https://use.mazemap.com/?campusid=742&sharepo
+ itype=identifier&sharepoi=E0007001%3A2C%3A847B\nID 4136020
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20270129T121500Z
+DTEND:20270129T140000Z
+UID:4144697--425816690-0@timeedit.com
+DTSTAMP:20270102T133914Z
+LAST-MODIFIED:20270102T133914Z
+URL:https://use.mazemap.com/?campusid=742&sharepoitype=identifier&sharepoi=
+ E0007003%3A2R.18
+SUMMARY:Sannolikhetslära och statistik: Lektion
+LOCATION:Lokal: R18
+DESCRIPTION:Kurs: Sannolikhetslära och statistik\, grundkurs \nLärare: Ci
+ gdem Cengiz \nUndervisningstyp: Lektion \nKarta: https://use.mazemap.com/?
+ campusid=742&sharepoitype=identifier&sharepoi=E0007003%3A2R.18\nID 4144697
 END:VEVENT
 END:VCALENDAR
