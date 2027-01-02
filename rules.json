@@ -1,3 +1,4 @@
+
 {
   "calendars": [
     {
@@ -14,6 +15,26 @@
       "file": "miljoteknik.ics",
       "name": "Miljöteknik",
       "match": "^TKMJ24"
+    },
+    {
+      "file": "formgivning.ics",
+      "name": "Formgivning",
+      "match": "^TMPR11"
+    },
+    {
+      "file": "sannolikhetslara-och-statistik.ics",
+      "name": "Sannolikhetslära och statistik",
+      "match": "^TAMS11"
+    },
+    {
+      "file": "produktionsteknik.ics",
+      "name": "Produktionsteknik",
+      "match": "^TMPT06"
+    },
+    {
+      "file": "hallfasthetslara-grundkurs.ics",
+      "name": "Hållfasthetslära, grundkurs",
+      "match": "^TMHL07"
     }
   ],
   "rules": [
@@ -31,6 +52,26 @@
       "field": "SUMMARY",
       "pattern": "^TKMJ24\\\\, ([^\\\\,]+)(\\\\,.*)?$",
       "replace": "Miljöteknik: \\1"
+    },
+    {
+      "field": "SUMMARY",
+      "pattern": "^TMPR11\\\\, ([^\\\\,]+)(\\\\,.*)?$",
+      "replace": "Formgivning: \\1"
+    },
+    {
+      "field": "SUMMARY",
+      "pattern": "^TAMS11\\\\, ([^\\\\,]+)(\\\\,.*)?$",
+      "replace": "Sannolikhetslära och statistik: \\1"
+    },
+    {
+      "field": "SUMMARY",
+      "pattern": "^TMPT06\\\\, ([^\\\\,]+)(\\\\,.*)?$",
+      "replace": "Produktionsteknik: \\1"
+    },
+    {
+      "field": "SUMMARY",
+      "pattern": "^TMHL07\\\\, ([^\\\\,]+)(\\\\,.*)?$",
+      "replace": "Hållfasthetslära\\\\, grundkurs: \\1"
     },
     {
       "field": "SUMMARY",
@@ -56,16 +97,6 @@
       "field": "SUMMARY",
       "pattern": ": TEN$",
       "replace": ": Tentamen"
-    },
-    {
-      "field": "SUMMARY",
-      "pattern": ": PROJ$",
-      "replace": ": Projekttid"
-    },
-    {
-      "field": "SUMMARY",
-      "pattern": ": EG$",
-      "replace": ": Eget Arbete"
     }
   ]
 }
